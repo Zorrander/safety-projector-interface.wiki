@@ -5,16 +5,27 @@
 
 The system was tested under Ubuntu 20.04 and using ROS Noetic. 
 
+Create your catkin workspace: 
+```
+mkdir -p catkin_ws/src
+```
+
 Download the repository using: 
-`git clone https://github.com/Zorrander/safety-projector-interface.git`
+```
+cd catkin_ws/src
+git clone https://github.com/Zorrander/safety-projector-interface.git .
+```
 
 Install dependencies with rosdep: 
 ```
-cd /path/to/your/catkin_ws
+cd ..
 rosdep install --from-paths src --ignore-src -r -y
 ```
 Build the project:
-`catkin_make`
+```
+source /opt/ros/noetic/setup.sh
+catkin_make
+```
 
 
 ### Start interface 
